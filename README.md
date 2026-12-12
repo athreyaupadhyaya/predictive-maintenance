@@ -2,7 +2,7 @@
 
 Predicts industrial machine failures from sensor readings using machine learning, with an interactive Streamlit dashboard.
 
-**Live app:** _coming soon_
+**Live app:** [predictive-maintenance-athreya.streamlit.app](https://predictive-maintenance-athreya.streamlit.app)
 
 ![Torque vs tool wear](images/04_torque_vs_wear.png)
 
@@ -46,7 +46,7 @@ Python · Pandas · NumPy · Matplotlib · Scikit-learn · XGBoost · Streamlit 
 
 ## Run locally
 
-    git clone https://github.com/<your-username>/predictive-maintenance.git
+    git clone https://github.com/athreyaupadhyaya/predictive-maintenance.git
     cd predictive-maintenance
     python3 -m venv venv
     source venv/bin/activate
